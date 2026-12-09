@@ -1,0 +1,52 @@
+{
+  "name": "Cerberus",
+  "shaders": {
+    "vertex": "textured.vert",
+    "fragment": "textured.frag"
+  },
+  "render_state": {
+    "blend": false,
+    "depth_test": true,
+    "cull_face": "back"
+  },
+  "model": "Cerberus.obj",
+  "uniforms": {
+    "materialColor": {
+      "type": "vec4",
+      "value": [1.0, 1.0, 1.0, 1.0]
+    },
+    "u_exposure": {
+      "type": "float",
+      "value": 1.0
+    },
+    "resolution": {
+      "type": "vec2",
+      "value": [800.0, 600.0]
+    },
+    "u_view": {
+      "type": "mat4",
+      "value": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+    },
+    "u_projection": {
+      "type": "mat4",
+      "value": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+    },
+    "u_modelPosition": {
+      "type": "vec3",
+      "value": [-50.0, 0.0, 0.0]
+    },
+    "u_modelRotation": {
+      "type": "vec3",
+      "value": [0.55, 0.7, 0.0]
+    },
+    "u_modelScale": {
+      "type": "vec3",
+      "value": [1.0, 1.0, 1.0]
+    },
+    "u_albedoMap": {
+      "type": "sampler2D",
+      "value": "Cerberus_A.jpg",
+      "slot": 0
+    }
+  }
+}
